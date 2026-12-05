@@ -1,30 +1,68 @@
 ---
 layout: default
+homepage: true
 title: Robot Learning Collective
-description: Open-sourcing AI models for robotics
+description: Keeping physical AI open
 og_image: /assets/winning-behavior-1k-challenge/RLC.jpeg
 header_links:
-  - text: GitHub
-    url: https://github.com/Robot-Learning-Collective
   - text: Discord
     url: https://discord.gg/QD5ecmqU4R
 ---
 
-Welcome to the Robot Learning Collective. We are an independent community sharing research in embodied AI. We care about individuality, curiosity, and practical mindset. Our goal is to bring passionate people together, do cool and impactful projects, and share what we learn with the wider community.
+<div class="home-intro">
+  <p>We’re an independent community in London learning about embodied AI. We meet to read papers, build robots and get to know people who share our curiosity. We keep our work open and share what we learn.</p>
+</div>
 
+<section class="home-section projects" aria-labelledby="projects-title">
+  <div class="section-heading">
+    <h2 id="projects-title">Our projects</h2>
+  </div>
+  <article class="project-entry">
+    <h3><a href="{{ '/behavior-1k-2026/' | relative_url }}">Behavior 2026 <span class="project-subtitle">(Outstanding Open Source Solution)</span></a></h3>
+    <p>We took <strong>9th place</strong> in the Challenge this year, 1st among independent teams (CoRL 2026). This year the Challenge doubled in size, with 100 diverse household tasks. We pushed our VLA policy further and achieved promising results with the agentic approach. As always, everything we built is fully open: code, model, and analysis.</p>
+  </article>
+  <article class="project-entry">
+    <h3><a href="{{ '/vla-0-smol.html' | relative_url }}">VLA-0-Smol</a></h3>
+    <p>We present a compact VLA model that achieves a high score on simulation benchmarks with a clear recipe to reproduce results and a detailed ablation study showing the impact of key design choices.</p>
+  </article>
+  <article class="project-entry">
+    <h3><a href="{{ '/winning-behavior-1k-challenge.html' | relative_url }}">Winning Behavior 1K Challenge</a></h3>
+    <p>We took <strong>1st place</strong> in the NeurIPS 2025 BEHAVIOR Challenge, the largest VLA simulation competition. The task was to solve 50 diverse household activities by imitating human behavior. Everything we built is fully open, including the code, models, and analysis.</p>
+  </article>
+</section>
 
-# 🚀 Our projects
+<section class="home-section paper-club" aria-labelledby="paper-club-title">
+  <div class="section-heading">
+    <h2 id="paper-club-title">Paper Club</h2>
+  </div>
+  <p class="section-intro">We meet monthly to work through robotics papers together. Follow us on <a href="https://luma.com/calendar/cal-iUze3MMG6s9dXHP">Luma</a> for the next session.</p>
+  <ol class="session-list">
+    {% for session in site.data.paper_club %}
+    <li class="session-entry">
+      <time datetime="{{ session.date }}">{{ session.date | date: '%-d %b %Y' }}</time>
+      <div class="session-content">
+        <h3>{{ session.title | escape }}</h3>
+        <p class="session-description">{{ session.description | escape }}</p>
+        <p class="session-presenter">{{ session.presenter | escape }}</p>
+        <ul class="session-resources" aria-label="Resources for {{ session.title | escape }}">
+          {% for resource in session.resources %}
+          <li><a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
 
-<style>
-.main-content > h2 { font-size: 1.5rem; }
-</style>
+<p class="home-contact"><a href="mailto:zaringleb@robotlearningcollective.org">Contact us</a></p>
 
-## [Behavior 2026 (Outstanding Open Source Solution)](behavior-1k-2026/)
-
-We took **9th place** in the Challenge this year, 1st among independent teams (CoRL 2026). This year the Challenge doubled in size, with 100 diverse household tasks. We pushed our VLA policy further and achieved promising results with the agentic approach. As always, everything we built is fully open: code, model, and analysis.
-
-## [VLA-0-Smol](vla-0-smol.md)
-We present a compact VLA model that achieves a high score on simulation benchmarks with a clear recipe to reproduce results and a detailed ablation study showing the impact of key design choices.
-
-## [Winning Behavior 1K Challenge](winning-behavior-1k-challenge.md)
-We took **1st place** in the NeurIPS 2025 BEHAVIOR Challenge, the largest VLA simulation competition. The task was to solve 50 diverse household activities by imitating human behavior. Everything we built is fully open, including the code, models, and analysis.
+<section class="community" aria-label="Photos from our meetups">
+  <div class="photo-board" role="group" aria-label="Photos from our meetups">
+    {% for photo in site.data.home_photos %}
+    <a class="board-photo {{ photo.prominence }}" href="{{ photo.src | relative_url }}" style="--x: {{ photo.x }}; --y: {{ photo.y }}; --w: {{ photo.w }}; --angle: {{ photo.angle }}deg; --layer: {{ photo.layer }};" aria-label="{{ photo.alt | escape }} — view photo">
+      <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async" style="object-position: {{ photo.position | default: 'center' }};">
+    </a>
+    {% endfor %}
+  </div>
+</section>
