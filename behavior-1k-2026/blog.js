@@ -129,7 +129,7 @@ Promise.all([getJson('episodes/manifest.json'), getJson('data/tasks_2025.json'),
         }
         selectedTask.replaceChildren(taskName, ...badges);
         episodeFrame.title = `${name} episode viewer`;
-        episodeFrame.src = `./episode.html?embed=1&episode=${encodeURIComponent(task.firstEpisode)}`;
+        episodeFrame.src = `./episode.html?v=20261205-r2&embed=1&episode=${encodeURIComponent(task.firstEpisode)}`;
       });
       taskBars.append(bar);
     }
