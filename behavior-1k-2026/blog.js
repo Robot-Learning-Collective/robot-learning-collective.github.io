@@ -2,7 +2,7 @@ const tabs = document.getElementById('example-tabs');
 const video = document.getElementById('example-video');
 const instruction = document.getElementById('example-instruction');
 
-fetch('https://storage.googleapis.com/rlc-behavior-2026-public-exhibit/training-examples/manifest.json')
+fetch('https://pub-0708007f97df425f80084c62a45ed75c.r2.dev/training-examples/manifest.json')
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -39,7 +39,7 @@ const taskBars = document.getElementById('task-bars');
 const selectedTask = document.getElementById('selected-task');
 const episodeFrame = document.getElementById('episode-frame');
 const taskTooltip = document.getElementById('task-tooltip');
-const EXHIBIT = 'https://storage.googleapis.com/rlc-behavior-2026-public-exhibit/';
+const EXHIBIT = 'https://pub-0708007f97df425f80084c62a45ed75c.r2.dev/';
 const getJson = path => fetch(EXHIBIT + path).then(response => {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.json();
@@ -129,7 +129,7 @@ Promise.all([getJson('episodes/manifest.json'), getJson('data/tasks_2025.json'),
         }
         selectedTask.replaceChildren(taskName, ...badges);
         episodeFrame.title = `${name} episode viewer`;
-        episodeFrame.src = `./episode.html?embed=1&episode=${encodeURIComponent(task.firstEpisode)}`;
+        episodeFrame.src = `./episode.html?v=20261205-r2&embed=1&episode=${encodeURIComponent(task.firstEpisode)}`;
       });
       taskBars.append(bar);
     }

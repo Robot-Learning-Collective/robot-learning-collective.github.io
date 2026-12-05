@@ -207,7 +207,7 @@ video.addEventListener("timeupdate", update);
 video.addEventListener("seeked", update);
 video.addEventListener("error", () => { if (episode) showError(new Error("Video could not be loaded")); });
 
-fetch("https://storage.googleapis.com/rlc-behavior-2026-public-exhibit/episodes/manifest.json")
+fetch("https://pub-0708007f97df425f80084c62a45ed75c.r2.dev/episodes/manifest.json")
   .then(response => { if (!response.ok) throw new Error("Public manifest could not be loaded"); return response.json(); })
   .then(data => {
     manifest = data.episodes || [];
