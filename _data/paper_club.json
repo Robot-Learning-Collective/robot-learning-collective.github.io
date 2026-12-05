@@ -1,0 +1,302 @@
+[
+  {
+    "number": 8,
+    "date": "2026-12-03",
+    "title": "Our Behavior 2026 solution",
+    "presenter": "Gleb Zarin, Ilia Larchenko, Atindra Nair & Anjana Yodaiken · demo by Abdullah",
+    "resources": [
+      {
+        "label": "Slides",
+        "url": "https://docs.google.com/presentation/d/1PEKDO7u-o06kcXgHn9VcPW78VWthi6yBjNCJYKvMR2A/edit?usp=sharing",
+        "type": "slides"
+      },
+      {
+        "label": "Blog, paper & code",
+        "url": "https://robot-learning-collective.github.io/behavior-1k-2026/",
+        "type": "project"
+      }
+    ],
+    "event_url": "https://luma.com/aaokawno",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1576360206106099863",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1578807397487611956",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1578187231837945927",
+      "https://docs.google.com/presentation/d/1PEKDO7u-o06kcXgHn9VcPW78VWthi6yBjNCJYKvMR2A/"
+    ],
+    "recording_status": "Not recorded; confirmed in the post-event discussion.",
+    "description": "Our VLA and agentic approaches to the Behavior 2026 robotics competition, recognised with the Outstanding Open Source Solution Award at CoRL 2026."
+  },
+  {
+    "number": 7,
+    "date": "2026-10-23",
+    "title": "Robotics fundamentals: motors, control & force sensing",
+    "presenter": "Alex Ruben, Anjana Yodaiken, Nick Kosanovic & Ville Kuosmanen",
+    "resources": [
+      {
+        "label": "Recording",
+        "url": "https://drive.google.com/file/d/1FbbWH5HvS9q3joH0FNQ8DscL2OmXEZll/view?usp=sharing",
+        "type": "recording"
+      },
+      {
+        "label": "Alex's slides",
+        "url": "https://docs.google.com/presentation/d/1dzZxZ0j9wvQE8JLvaW6dqfnjay8WO6oY31ThPntfj5Y/",
+        "type": "slides"
+      },
+      {
+        "label": "Anjana's slides",
+        "url": "https://docs.google.com/presentation/d/13oFmxSr-UHdoP6bUY-vrldWY6zZUNeX7/edit?usp=sharing&ouid=118391498545786879018&rtpof=true&sd=true",
+        "type": "slides"
+      },
+      {
+        "label": "Ville's slides",
+        "url": "https://docs.google.com/presentation/d/1ADhsmRtEdY8Ml3_RXNq3L_exkilsJc3bwlLKssj7nUI/edit?usp=sharing",
+        "type": "slides"
+      },
+      {
+        "label": "Nick's projects",
+        "url": "https://nicks-robots.com/",
+        "type": "project"
+      },
+      {
+        "label": "FACTR",
+        "url": "https://arxiv.org/abs/2502.17432",
+        "type": "paper"
+      },
+      {
+        "label": "FACTR 2",
+        "url": "https://arxiv.org/pdf/2606.12406",
+        "type": "paper"
+      }
+    ],
+    "event_url": "https://luma.com/0iux35ra",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1561106842275291166",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1563570207249924227",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1563542337773375559",
+      "https://luma.com/0iux35ra",
+      "https://nicks-robots.com/"
+    ],
+    "description": "From AI commands to actions on real hardware: motors, actuators, control and learned force sensing, with a live FACTR demo."
+  },
+  {
+    "number": 6,
+    "date": "2026-07-24",
+    "title": "Imitation learning for robotics 101",
+    "presenter": "Gleb Zarin & Anjana Yodaiken",
+    "resources": [
+      {
+        "label": "Recording",
+        "url": "https://drive.google.com/file/d/1B8V6hL2kLmB2ouXaNjz5xlwVhfpF1-6N/view?usp=sharing",
+        "type": "recording"
+      },
+      {
+        "label": "Miro board",
+        "url": "https://miro.com/app/board/uXjVHEVUPm8=/?share_link_id=666926116004",
+        "type": "slides"
+      },
+      {
+        "label": "DiT policy",
+        "url": "https://dit-policy.github.io/",
+        "type": "paper"
+      },
+      {
+        "label": "Training code",
+        "url": "https://github.com/Robot-Learning-Collective/pusht-slim",
+        "type": "code"
+      },
+      {
+        "label": "Data collection",
+        "url": "https://github.com/Robot-Learning-Collective/pusht-mobile",
+        "type": "code"
+      },
+      {
+        "label": "Our dataset",
+        "url": "https://huggingface.co/datasets/zaringleb/pusht_mobile",
+        "type": "dataset"
+      }
+    ],
+    "event_url": "https://luma.com/hb6g8ii6",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1520427561845264596",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1530694109273264260",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1530270190783168572",
+      "https://luma.com/hb6g8ii6",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1530694294908964885"
+    ],
+    "description": "Our compact, nanoGPT-style implementation of a DiT flow-matching policy, with live data collection and model training."
+  },
+  {
+    "number": 5,
+    "date": "2026-06-15",
+    "title": "MolmoAct 2",
+    "presenter": "Oleg Balakhnov",
+    "resources": [
+      {
+        "label": "Recording",
+        "url": "https://drive.google.com/file/d/1LrLi_dpoZllhjtWAuTBhha3M-lmZ-ugY/view?usp=sharing",
+        "type": "recording"
+      },
+      {
+        "label": "Paper",
+        "url": "https://allenai.org/papers/molmoact2",
+        "type": "paper"
+      },
+      {
+        "label": "Blog",
+        "url": "https://allenai.org/blog/molmoact2",
+        "type": "blog"
+      }
+    ],
+    "event_url": "https://luma.com/o3vq0z7h",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1512904300089835580",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1516208303452196885",
+      "https://uk.linkedin.com/in/oleg-balakhnov-a591a1233"
+    ],
+    "description": "An unusually open VLA, from pretraining to fine-tuning: data, code, checkpoints and detailed ablations showing which training decisions mattered."
+  },
+  {
+    "number": 4,
+    "date": "2026-05-08",
+    "title": "Scaling world models",
+    "presenter": "Giacomo Gallino",
+    "resources": [
+      {
+        "label": "Representation autoencoders",
+        "url": "https://arxiv.org/abs/2510.11690",
+        "type": "paper"
+      },
+      {
+        "label": "Mixture-of-Depths",
+        "url": "https://arxiv.org/abs/2404.02258",
+        "type": "paper"
+      },
+      {
+        "label": "Mixture of Contexts",
+        "url": "https://arxiv.org/abs/2508.21058",
+        "type": "paper"
+      },
+      {
+        "label": "Foveated Diffusion",
+        "url": "https://bchao1.github.io/foveated-diffusion/",
+        "type": "paper"
+      }
+    ],
+    "event_url": "https://luma.com/wcfi5v5c",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1497591722329505963",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1502445814356639804",
+      "https://luma.com/wcfi5v5c",
+      "https://www.linkedin.com/in/giacomo-gallino-513453153/",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1497598155867422820"
+    ],
+    "recording_status": "Not recorded; organizer explicitly says they forgot to hit record.",
+    "description": "What it takes to scale world models for real applications: representation choices and how to allocate compute across space and time."
+  },
+  {
+    "number": 3,
+    "date": "2026-04-17",
+    "title": "World models intro: 1X, mimic-video & Rhoda AI",
+    "presenter": "Gleb Zarin",
+    "resources": [
+      {
+        "label": "Recording",
+        "url": "https://drive.google.com/file/d/1vnFJJNOqdYdWfxwHgSr-565ncW7V_-va/view?usp=sharing",
+        "type": "recording"
+      },
+      {
+        "label": "Miro board",
+        "url": "https://miro.com/app/board/uXjVIkF1V1M=/?moveToWidget=3458764664508927189&cot=14",
+        "type": "slides"
+      },
+      {
+        "label": "1X World Model",
+        "url": "https://www.1x.tech/discover/world-model-self-learning",
+        "type": "paper"
+      },
+      {
+        "label": "mimic-video",
+        "url": "https://mimic-video.github.io/",
+        "type": "paper"
+      },
+      {
+        "label": "Rhoda AI",
+        "url": "https://www.rhoda.ai/research/direct-video-action",
+        "type": "paper"
+      }
+    ],
+    "event_url": "https://luma.com/8tlc5s3g",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1493352405679735084",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1494818710203142184",
+      "https://luma.com/8tlc5s3g"
+    ],
+    "description": "Using pretrained video models to predict how a task unfolds, then turning those predictions into robot actions."
+  },
+  {
+    "number": 2,
+    "date": "2026-03-20",
+    "title": "DreamZero & DreamDojo",
+    "presenter": "Igor Kotenkov",
+    "resources": [
+      {
+        "label": "Recording",
+        "url": "https://drive.google.com/file/d/1sgSWp_OJ670IG8JC91WqSEfqNguCwjE5/view?usp=sharing&t=125",
+        "type": "recording"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1SCfkOgIKQU_9coRnYcBAWhzV4-K_CtMj/view?usp=sharing",
+        "type": "slides"
+      },
+      {
+        "label": "Miro board",
+        "url": "https://miro.com/app/board/uXjVGvZSsMk=/?share_link_id=435025440864",
+        "type": "slides"
+      },
+      {
+        "label": "DreamZero",
+        "url": "https://dreamzero0.github.io/",
+        "type": "paper"
+      },
+      {
+        "label": "DreamDojo",
+        "url": "https://dreamdojo-world.github.io/",
+        "type": "paper"
+      }
+    ],
+    "event_url": "https://luma.com/m02wrg6k",
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1482154416776937522",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1484683101576757248",
+      "https://www.linkedin.com/posts/zaringleb_heres-the-recording-from-our-underground-activity-7441195205724327936-rjTY",
+      "https://www.linkedin.com/posts/zaringleb_paper-club-world-models-for-robotics-part-activity-7438363632222007296-KRb6"
+    ],
+    "description": "Two NVIDIA approaches to using video world models for robot control."
+  },
+  {
+    "number": 1,
+    "date": "2026-02-20",
+    "title": "NVIDIA Cosmos Policy",
+    "presenter": "Oleg Balakhnov",
+    "resources": [
+      {
+        "label": "Recording",
+        "url": "https://drive.google.com/file/d/16SlshBOhb_sQUn9a-naIinyriJCqNBb0/view?usp=sharing",
+        "type": "recording"
+      },
+      {
+        "label": "Paper & code",
+        "url": "https://research.nvidia.com/labs/dir/cosmos-policy/",
+        "type": "paper"
+      }
+    ],
+    "event_url": null,
+    "source_urls": [
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1467257305807589632",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1473821111258054791",
+      "https://discord.com/channels/1408816783850209374/1467171834301780110/1474817331241681018"
+    ],
+    "description": "An introduction to world models and how Cosmos Policy adapts a pretrained video model for robot control and planning."
+  }
+]

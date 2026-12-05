@@ -1,0 +1,68 @@
+/* Homepage only. The shared Cayman theme remains unchanged on project pages. */
+.homepage { color: #4b575c; background: #fff; }
+.homepage .page-header { padding: 3rem 1.5rem 2.4rem; }
+.homepage .project-name { font-size: clamp(2rem, 4.5vw, 3.25rem); letter-spacing: -.035em; line-height: 1.2; }
+.homepage .project-tagline { margin-top: .8rem; margin-bottom: 1.5rem; opacity: .88; }
+.homepage .page-header .btn { padding: .65rem 1.2rem; color: #fff; border-color: rgba(255, 255, 255, .4); background: rgba(255, 255, 255, .09); font-size: .9375rem; margin-bottom: 0; }
+.homepage .page-header .btn:hover { background: rgba(255, 255, 255, .18); }
+.homepage .main-content { max-width: 64rem; padding: 0 4rem; font-size: 1rem; line-height: 1.7; }
+.homepage a:focus-visible { outline: 3px solid #197e87; outline-offset: 5px; border-radius: 2px; }
+.homepage .page-header a:focus-visible { outline-color: white; }
+.homepage .home-intro { padding: 2.2rem 0 1.1rem; }
+.homepage .home-intro p { font-size: 1.1875rem; line-height: 1.7; margin: 0; }
+.homepage .home-section { padding: 1.8rem 0 0; }
+.homepage .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .8rem; }
+.homepage .section-heading h2 { margin: 0; font-size: 1.875rem; font-weight: 400; color: #157a57; letter-spacing: -.025em; }
+.homepage .project-entry { margin: 1.45rem 0; }
+.homepage .project-entry h3 { margin: 0 0 .4rem; font-size: 1.25rem; line-height: 1.5; font-weight: 400; }
+.homepage .project-entry p { margin: 0; }
+.homepage .section-intro { margin: 0 0 .9rem; }
+.homepage .section-intro a { text-decoration: underline; text-underline-offset: 3px; }
+.homepage .session-list { list-style: none; padding: 0; margin: 0 0 2rem; }
+.homepage .session-entry { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1.1rem; padding: 1rem 0; }
+.homepage .session-entry time { padding-top: .15rem; font-size: .875rem; color: #68746f; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.homepage .session-entry h3 { font-size: 1.0625rem; line-height: 1.55; color: #33473d; margin: 0 0 .2rem; font-weight: 700; }
+.homepage .session-description { margin: .3rem 0 .35rem; font-size: .9375rem; line-height: 1.65; }
+.homepage .session-presenter { margin: 0; font-size: .9375rem; color: #68746f; }
+.homepage .session-resources { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; list-style: none; padding: 0; margin: .35rem 0 0; font-size: .875rem; }
+.homepage .session-resources a { display: inline-block; text-decoration: underline; text-underline-offset: 3px; }
+.homepage .home-contact { margin: 0; padding: 0 0 1.5rem; font-size: .9375rem; color: #68746f; }
+.homepage .home-contact a { overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 3px; }
+.homepage .community { padding: 1.8rem 0; background: #e9dfd0; box-shadow: 0 0 0 100vmax #e9dfd0; clip-path: inset(0 -100vmax); }
+
+/* Group and presentation photos anchor a loose arrangement of smaller snapshots. */
+.homepage .photo-board { position: relative; aspect-ratio: 1000 / 740; margin: 2rem -2.5rem 1.5rem; isolation: isolate; }
+.homepage .board-photo { position: absolute; display: block; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--w) * 1%); transform: rotate(var(--angle)); z-index: var(--layer); border: 5px solid #fff; border-bottom-width: 10px; background: white; box-shadow: 0 2px 8px #233d3223; transition: transform 160ms ease, box-shadow 160ms ease; }
+.homepage .board-photo img { display: block; width: 100%; height: auto; object-fit: cover; filter: saturate(.8); }
+.homepage .board-photo.small img { filter: saturate(.65); }
+.homepage .board-photo:hover, .homepage .board-photo:focus-visible { z-index: 30; transform: rotate(0deg) scale(1.06); box-shadow: 0 5px 20px #233d3233; }
+
+@media (max-width: 64rem) {
+  .homepage .main-content { padding: 0 2.5rem; }
+  .homepage .photo-board { margin-left: -.75rem; margin-right: -.75rem; }
+}
+@media (max-width: 42rem) {
+  .homepage .page-header { padding: 2.35rem 1.25rem 2rem; }
+  .homepage .project-name { max-width: 24rem; margin-left: auto; margin-right: auto; }
+  .homepage .project-tagline { font-size: 1.0625rem; margin-bottom: 1.5rem; }
+  .homepage .page-header .btn { display: inline-block; width: auto; padding: .65rem .7rem; margin: .2rem; font-size: .875rem; }
+  .homepage .main-content { padding: 0 1.4rem; }
+  .homepage .home-intro { padding: 1.75rem 0 .9rem; }
+  .homepage .home-intro p { font-size: 1.0625rem; }
+  .homepage .section-heading { gap: .5rem; flex-wrap: wrap; }
+  .homepage .section-heading h2 { font-size: 1.75rem; }
+  .homepage .home-section { padding-top: 1.6rem; }
+  .homepage .project-entry { margin: 1.25rem 0; }
+  .homepage .project-entry h3 { font-size: 1.125rem; }
+  .homepage .session-entry { grid-template-columns: 1fr; gap: .3rem; padding: 1.05rem 0; }
+  .homepage .session-resources { gap: .25rem 1.25rem; }
+  .homepage .session-resources a { padding: .2rem 0; }
+  .homepage .photo-board { aspect-ratio: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(2.6rem, 16vw, 6rem); grid-auto-flow: dense; gap: .45rem; margin: 1.8rem -.4rem; }
+  .homepage .board-photo { position: relative; left: auto; top: auto; width: 100%; height: 100%; grid-column: span 1; border-width: 3px; border-bottom-width: 6px; }
+  .homepage .board-photo img { height: 100%; object-fit: contain; }
+  .homepage .board-photo.large { grid-column: span 2; grid-row: span 2; }
+  .homepage .board-photo.portrait { grid-row: span 3; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .homepage .board-photo { transition: none; }
+}

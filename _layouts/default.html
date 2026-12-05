@@ -18,6 +18,10 @@
     -->
     <link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    {% if page.homepage %}
+    <title>{{ page.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/home/home.css' | relative_url }}">
+    {% endif %}
 
     {% if page.citation_title %}
     <meta name="citation_title" content="{{ page.citation_title }}">
@@ -47,7 +51,7 @@
     <meta name="twitter:image" content="https://robot-learning-collective.github.io{{ page.og_image }}">
     {% endif %}
   </head>
-  <body>
+  <body{% if page.homepage %} class="homepage"{% endif %}>
     <header class="page-header" role="banner">
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
       <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
