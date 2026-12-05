@@ -57,7 +57,7 @@ function addFailureSeries(plot, year, value) {
   plot.append(line);
 }
 
-fetch('https://storage.googleapis.com/rlc-behavior-2026-public-exhibit/data/failure_reasons_shared_2025_2026.json')
+fetch('https://pub-0708007f97df425f80084c62a45ed75c.r2.dev/data/failure_reasons_shared_2025_2026.json')
   .then(response => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();

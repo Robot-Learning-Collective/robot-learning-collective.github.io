@@ -195,7 +195,7 @@
     detail.replaceChildren(el('p', error.message || 'Episode could not be loaded.'));
     $('agent-step-count').textContent = 'Unavailable';
   }
-  fetch('https://storage.googleapis.com/rlc-behavior-2026-public-exhibit/agent-rollouts/full/manifest.json?v=20261111-full')
+  fetch('https://pub-0708007f97df425f80084c62a45ed75c.r2.dev/agent-rollouts/full/manifest.json?v=20261111-full')
     .then(response => { if (!response.ok) throw new Error('Episode list could not be loaded'); return response.json(); })
     .then(manifest => {
       if (!manifest.episodes?.length) throw new Error('No agent rollouts are available');
