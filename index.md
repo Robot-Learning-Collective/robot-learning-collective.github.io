@@ -10,7 +10,7 @@ header_links:
 ---
 
 <div class="home-intro">
-  <p>We’re an independent community in London learning about embodied AI. We meet to read papers, build robots and get to know people who share our curiosity. We keep our work open and share what we learn.</p>
+  <p>We’re an independent community centred around London for people curious about robotics and physical AI. We learn together by reading papers and hacking robots. We value open discussion and always share our work so others can learn from it and build on it.</p>
 </div>
 
 <section class="home-section projects" aria-labelledby="projects-title">
