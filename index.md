@@ -7,6 +7,10 @@ og_image: /assets/winning-behavior-1k-challenge/RLC.jpeg
 header_links:
   - text: Discord
     url: https://discord.gg/QD5ecmqU4R
+  - text: Luma
+    url: https://luma.com/calendar/cal-iUze3MMG6s9dXHP
+  - text: Contact us
+    url: mailto:zaringleb@robotlearningcollective.org
 ---
 
 <div class="home-intro">
@@ -54,8 +58,6 @@ header_links:
     {% endfor %}
   </ol>
 </section>
-
-<p class="home-contact"><a href="mailto:zaringleb@robotlearningcollective.org">Contact us</a></p>
 
 <section class="community" aria-label="Photos from our meetups">
   <div class="photo-board" role="group" aria-label="Photos from our meetups">
