@@ -26,8 +26,6 @@
 .homepage .session-presenter { margin: 0; font-size: .9375rem; color: #68746f; }
 .homepage .session-resources { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; list-style: none; padding: 0; margin: .35rem 0 0; font-size: .875rem; }
 .homepage .session-resources a { display: inline-block; text-decoration: underline; text-underline-offset: 3px; }
-.homepage .home-contact { margin: 0; padding: 0 0 1.5rem; font-size: .9375rem; color: #68746f; }
-.homepage .home-contact a { overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 3px; }
 .homepage .community { padding: 1.8rem 0; background: #e9dfd0; box-shadow: 0 0 0 100vmax #e9dfd0; clip-path: inset(0 -100vmax); }
 
 /* Group and presentation photos anchor a loose arrangement of smaller snapshots. */
