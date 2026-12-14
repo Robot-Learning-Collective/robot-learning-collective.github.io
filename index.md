@@ -5,11 +5,9 @@ title: Robot Learning Collective
 description: Keeping physical AI open
 og_image: /assets/winning-behavior-1k-challenge/RLC.jpeg
 header_links:
-  - text: Discord
+  - text: Join Discord
     url: https://discord.gg/QD5ecmqU4R
-  - text: Luma
-    url: https://luma.com/calendar/cal-iUze3MMG6s9dXHP
-  - text: Contact us
+  - text: Email us
     url: mailto:zaringleb@robotlearningcollective.org
 ---
 
@@ -19,7 +17,7 @@ header_links:
 
 <section class="home-section projects" aria-labelledby="projects-title">
   <div class="section-heading">
-    <h2 id="projects-title">Our projects</h2>
+    <h2 id="projects-title">Our projects <span class="heading-emoji" aria-hidden="true">🚀</span></h2>
   </div>
   <article class="project-entry">
     <h3><a href="{{ '/behavior-1k-2026/' | relative_url }}">Behavior 2026 <span class="project-subtitle">(Outstanding Open Source Solution)</span></a></h3>
@@ -37,18 +35,19 @@ header_links:
 
 <section class="home-section paper-club" aria-labelledby="paper-club-title">
   <div class="section-heading">
-    <h2 id="paper-club-title">Paper Club</h2>
+    <h2 id="paper-club-title">Paper Club <span class="heading-emoji" aria-hidden="true">📚</span></h2>
+    <a class="meetup-link" href="https://luma.com/calendar/cal-iUze3MMG6s9dXHP">Upcoming meetups on Luma <span aria-hidden="true">↗</span></a>
   </div>
-  <p class="section-intro">We meet monthly to work through robotics papers together. Follow us on <a href="https://luma.com/calendar/cal-iUze3MMG6s9dXHP">Luma</a> for the next session.</p>
+  <p class="section-intro">We meet monthly to work through robotics papers together.</p>
   <ol class="session-list">
     {% for session in site.data.paper_club %}
     <li class="session-entry">
       <time datetime="{{ session.date }}">{{ session.date | date: '%-d %b %Y' }}</time>
       <div class="session-content">
         <h3>{{ session.title | escape }}</h3>
-        <p class="session-description">{{ session.description | escape }}</p>
+        <p class="session-description">{{ session.description | escape }}{% if session.resources.size > 0 %}&nbsp;<button class="materials-toggle" type="button" aria-expanded="false" aria-controls="session-materials-{{ forloop.index }}" aria-label="Show materials for {{ session.title | escape }}" title="Show materials" hidden><span aria-hidden="true">&hellip;</span></button>{% endif %}</p>
         <p class="session-presenter">{{ session.presenter | escape }}</p>
-        <ul class="session-resources" aria-label="Resources for {{ session.title | escape }}">
+        <ul id="session-materials-{{ forloop.index }}" class="session-resources" aria-label="Resources for {{ session.title | escape }}">
           {% for resource in session.resources %}
           <li><a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a></li>
           {% endfor %}
@@ -58,6 +57,8 @@ header_links:
     {% endfor %}
   </ol>
 </section>
+
+<script src="{{ '/assets/home/home.js' | relative_url }}" defer></script>
 
 <section class="community" aria-label="Photos from our meetups">
   <div class="photo-board" role="group" aria-label="Photos from our meetups">
